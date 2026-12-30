@@ -84,5 +84,5 @@ All rights reserved unless otherwise specified by the repository owner.
 <p align="center">
   <strong>KRYPTON FF</strong>
   <br>
-  Built for the gaming community. 🟠
+  Built for the gaming community 🟠
 </p>
